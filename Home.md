@@ -1,5 +1,6 @@
-# Forecast-API background
-Here are the algorithms we use in our forecaster,
+# Forecast-API algorithms
+
+Here are the algorithms used in Forecast-API,
 
 - Random Walk
 - Moving Average
